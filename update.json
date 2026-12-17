@@ -1,0 +1,7 @@
+{
+  "versionCode": 12,
+  "versionName": "3.6",
+  "apkUrl": "https://github.com/INDUSFALCON/InstandoPlus/releases/latest/download/InstandoPlus.apk",
+  "sha256": "PENDING_CI_APK_SHA256",
+  "notes": "Faster photo & carousel downloads with parallel slide downloading, a strict one-at-a-time download queue with Waiting status, automatic retries with fresh-link recovery, and a fix for HTTP 403 errors on photo posts by preserving Instagram's signed CDN URLs."
+}

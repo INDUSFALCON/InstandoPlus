@@ -1,0 +1,7 @@
+{
+  "versionCode": 10,
+  "versionName": "3.4",
+  "apkUrl": "https://github.com/INDUSFALCON/InstandoPlus/releases/latest/download/InstandoPlus.apk",
+  "sha256": "937c881c345c56fb931d92f53673c42c1b98ba28035b92ffb15092cdc9fd0d39",
+  "notes": "Automatic updates (OTA), green Clear downloaded history button and the real app icon in the header."
+}

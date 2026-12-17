@@ -1,0 +1,7 @@
+{
+  "versionCode": 13,
+  "versionName": "3.7",
+  "apkUrl": "https://github.com/INDUSFALCON/InstandoPlus/releases/latest/download/InstandoPlus.apk",
+  "sha256": "4a1efd97b1af0f2eb5deaa45b31e298da216685ae6852289a3b5e7f76a7ea562",
+  "notes": "Photo and carousel downloads now save true full-resolution, uncropped images instead of 150x150 or 640x640 cropped renditions. Fixes Polaris image candidate selection, reads full-resolution slides from embedded carousel/embed data, rejects cropped og:image and thumbnail fallbacks, and hardens the SaveInsta and WebView fallback parsers."
+}

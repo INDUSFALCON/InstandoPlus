@@ -1,0 +1,7 @@
+{
+  "versionCode": 11,
+  "versionName": "3.5",
+  "apkUrl": "https://github.com/INDUSFALCON/InstandoPlus/releases/latest/download/InstandoPlus.apk",
+  "sha256": "de21b2d806cf065295b29fca1b8e0304c665901279dff4b2c2ef1b2be0af175d",
+  "notes": "New dedicated full-screen splash screen (shown for about 2 seconds before the app opens), plus automatic updates (OTA), green Clear downloaded history button and the real app icon in the header."
+}
